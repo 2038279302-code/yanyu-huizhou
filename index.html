@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#354c45" />
+    <meta
+      name="description"
+      content="2027 元旦，北京出发的双人徽州冬日旅行手卷。行程、手绘地图、美食与本地旅行纪念册。"
+    />
+    <title>烟雨入徽州 · 山水之间，三日人间</title>
+    <link rel="icon" href="./public/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/styles/style.css" />
+    <link rel="preload" as="image" href="./public/illustrations/hero.webp" />
+  </head>
+  <body>
+    <a class="skip-link" href="#journey">跳至旅行行程</a>
+    <div id="app"></div>
+    <dialog id="detail-dialog">
+      <header class="dialog-header">
+        <h2 class="dialog-title"></h2>
+        <button class="icon-button" data-close-dialog aria-label="关闭详情">
+          ×
+        </button>
+      </header>
+      <div class="dialog-body"></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
